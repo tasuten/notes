@@ -16,7 +16,7 @@
     "@astrojs/mdx": "^7.0.5",
     "@fontsource/fira-sans": "^5.3.1",
     "astro": "^7.5.3",
-    "cssnano": "^8.0.7",
+    "cssnano": "^10.2.0",
     "rehype-katex": "^7.0.1",
     "remark-math": "^6.0.0",
     "typescript": "^6.0.3"
